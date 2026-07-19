@@ -1,0 +1,24 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python and local tools
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.streamlit/
+
+# Local/generated model runs — mock samples below remain intentionally tracked
+data/predictions.csv
+data/verified_predictions.csv
+data/incident_reports.json
+data/incident_reports.md
+data/evaluation_report_real.json
+
+# Unrelated local installer
+install.sh
